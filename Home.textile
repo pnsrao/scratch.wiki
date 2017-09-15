@@ -7,3 +7,12 @@ For these 10 labels:  [ 1.  1.  1.  1.  0.  0.  1.  1.  0.  1.]
 0.00117 Seconds to predict 10 labels with SVC
 
 
+Using spatial binning of: 32 and 9 histogram bins
+Feature vector length: 3099
+3.14 Seconds to train SVC...
+Test Accuracy of SVC =  0.9457
+My SVC predicts:  [ 0.  1.  0.  0.  1.  1.  1.  0.  1.  0.]
+For these 10 labels:  [ 0.  1.  0.  0.  1.  1.  1.  0.  1.  0.]
+0.00116 Seconds to predict 10 labels with SVC
+
+64x64: Program shut down, same for 64x32
